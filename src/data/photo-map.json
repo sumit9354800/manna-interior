@@ -1,0 +1,851 @@
+{
+  "_readme": "Photo library: source photos live in assets/photos/<key>.jpg. Each slot (a file under public/images) is cropped from a source to the given aspect ratio by `npm run images`. Change a slot's src to swap a picture; add new sources by dropping a JPG in assets/photos and adding its alt text here.",
+  "sources": {
+    "contemporary-residence": {
+      "file": "assets/photos/contemporary-residence.jpg",
+      "alt": "Modern living room with a layered cove-lit ceiling, walnut media wall and a large city-view window"
+    },
+    "luxury-living-room": {
+      "file": "assets/photos/luxury-living-room.jpg",
+      "alt": "Cream living room with a curved backlit TV wall, arched display niches and sheer curtains"
+    },
+    "mannat-space-home-1": {
+      "file": "assets/photos/mannat-space-home-1.jpg",
+      "alt": "Double-height living room with a cream sectional, wood-slab coffee tables and tall sheer curtains"
+    },
+    "mannat-space-home-2": {
+      "file": "assets/photos/mannat-space-home-2.jpg",
+      "alt": "Warm kitchen with rustic wood cabinets, open shelving and a farmhouse sink below the window"
+    },
+    "mannat-space-home-3": {
+      "file": "assets/photos/mannat-space-home-3.jpg",
+      "alt": "Modern kitchen with a timber island, copper backsplash, globe pendants and bar stools"
+    },
+    "mannat-space-home-4": {
+      "file": "assets/photos/mannat-space-home-4.jpg",
+      "alt": "Master bedroom with a panelled tray ceiling, chandelier, tufted bench and garden-view windows"
+    },
+    "mannat-space-home-5": {
+      "file": "assets/photos/mannat-space-home-5.jpg",
+      "alt": "Bright dining area with a round table, slipcovered chairs, exposed beams and a drum pendant"
+    },
+    "mannat-space-home-6": {
+      "file": "assets/photos/mannat-space-home-6.jpg",
+      "alt": "Contemporary living space with textured armchairs, framed abstract art and a sculptural pendant"
+    },
+    "mannat-space-home-7": {
+      "file": "assets/photos/mannat-space-home-7.jpg",
+      "alt": "Cosy living room with grey sofas, a globe chandelier, round coffee tables and large framed prints"
+    },
+    "mannat-space-home-8": {
+      "file": "assets/photos/mannat-space-home-8.jpg",
+      "alt": "Calm bedroom with a timber headboard, botanical-print throw and open wooden shelving"
+    },
+    "modular-kitchen": {
+      "file": "assets/photos/modular-kitchen.jpg",
+      "alt": "Modular kitchen with high-gloss beige cabinets, a black chimney, marble counters and a breakfast bar"
+    }
+  },
+  "slots": {
+    "services/modular-interiors.jpg": {
+      "src": "modular-kitchen",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "services/modular-interiors-detail.jpg": {
+      "src": "mannat-space-home-3",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.15,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "services/full-home-interiors.jpg": {
+      "src": "mannat-space-home-1",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "services/full-home-interiors-detail.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.15,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "services/luxury-interiors.jpg": {
+      "src": "luxury-living-room",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "services/luxury-interiors-detail.jpg": {
+      "src": "mannat-space-home-4",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.15,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "services/renovations.jpg": {
+      "src": "mannat-space-home-6",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "services/renovations-detail.jpg": {
+      "src": "mannat-space-home-8",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.15,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "projects/project-01/cover.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "projects/project-01/01.jpg": {
+      "src": "mannat-space-home-1",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.0,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "projects/project-01/02.jpg": {
+      "src": "mannat-space-home-5",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.12,
+      "fx": 0.5,
+      "fy": 0.45
+    },
+    "projects/project-01/03.jpg": {
+      "src": "mannat-space-home-3",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.25,
+      "fx": 0.45,
+      "fy": 0.7
+    },
+    "projects/project-02/cover.jpg": {
+      "src": "luxury-living-room",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "projects/project-02/01.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.0,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "projects/project-02/02.jpg": {
+      "src": "mannat-space-home-4",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.12,
+      "fx": 0.5,
+      "fy": 0.45
+    },
+    "projects/project-02/03.jpg": {
+      "src": "mannat-space-home-1",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.25,
+      "fx": 0.45,
+      "fy": 0.7
+    },
+    "projects/project-03/cover.jpg": {
+      "src": "modular-kitchen",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "projects/project-03/01.jpg": {
+      "src": "mannat-space-home-3",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.0,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "projects/project-03/02.jpg": {
+      "src": "mannat-space-home-2",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.12,
+      "fx": 0.5,
+      "fy": 0.45
+    },
+    "projects/project-03/03.jpg": {
+      "src": "mannat-space-home-5",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.25,
+      "fx": 0.45,
+      "fy": 0.7
+    },
+    "projects/project-04/cover.jpg": {
+      "src": "mannat-space-home-7",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "projects/project-04/01.jpg": {
+      "src": "mannat-space-home-8",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.0,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "projects/project-04/02.jpg": {
+      "src": "mannat-space-home-6",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.12,
+      "fx": 0.5,
+      "fy": 0.45
+    },
+    "projects/project-04/03.jpg": {
+      "src": "mannat-space-home-2",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.25,
+      "fx": 0.45,
+      "fy": 0.7
+    },
+    "projects/project-05/cover.jpg": {
+      "src": "mannat-space-home-4",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "projects/project-05/01.jpg": {
+      "src": "luxury-living-room",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.0,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "projects/project-05/02.jpg": {
+      "src": "mannat-space-home-1",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.12,
+      "fx": 0.5,
+      "fy": 0.45
+    },
+    "projects/project-05/03.jpg": {
+      "src": "mannat-space-home-5",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.25,
+      "fx": 0.45,
+      "fy": 0.7
+    },
+    "projects/project-06/cover.jpg": {
+      "src": "mannat-space-home-6",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "projects/project-06/01.jpg": {
+      "src": "mannat-space-home-7",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.0,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "projects/project-06/02.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.12,
+      "fx": 0.5,
+      "fy": 0.45
+    },
+    "projects/project-06/03.jpg": {
+      "src": "mannat-space-home-1",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1.25,
+      "fx": 0.45,
+      "fy": 0.7
+    },
+    "gallery/living-room/01.jpg": {
+      "src": "mannat-space-home-1",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "gallery/living-room/02.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.75
+    },
+    "gallery/living-room/03.jpg": {
+      "src": "mannat-space-home-7",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.2,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "gallery/kitchen/01.jpg": {
+      "src": "mannat-space-home-2",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "gallery/kitchen/02.jpg": {
+      "src": "modular-kitchen",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "gallery/kitchen/03.jpg": {
+      "src": "mannat-space-home-3",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.3,
+      "fx": 0.6,
+      "fy": 0.6
+    },
+    "gallery/modern-kitchen/01.jpg": {
+      "src": "mannat-space-home-3",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "gallery/modern-kitchen/02.jpg": {
+      "src": "modular-kitchen",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.3,
+      "fx": 0.5,
+      "fy": 0.35
+    },
+    "gallery/modern-kitchen/03.jpg": {
+      "src": "mannat-space-home-2",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.35,
+      "fx": 0.5,
+      "fy": 0.65
+    },
+    "gallery/master-bedroom/01.jpg": {
+      "src": "mannat-space-home-4",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.6,
+      "fy": 0.5
+    },
+    "gallery/master-bedroom/02.jpg": {
+      "src": "mannat-space-home-8",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "gallery/master-bedroom/03.jpg": {
+      "src": "mannat-space-home-4",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.5,
+      "fx": 0.5,
+      "fy": 0.72
+    },
+    "gallery/dining-area/01.jpg": {
+      "src": "mannat-space-home-5",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "gallery/dining-area/02.jpg": {
+      "src": "mannat-space-home-5",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.5,
+      "fx": 0.5,
+      "fy": 0.7
+    },
+    "gallery/dining-area/03.jpg": {
+      "src": "mannat-space-home-3",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.4,
+      "fx": 0.75,
+      "fy": 0.75
+    },
+    "gallery/bedroom/01.jpg": {
+      "src": "mannat-space-home-8",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.4,
+      "fy": 0.5
+    },
+    "gallery/bedroom/02.jpg": {
+      "src": "mannat-space-home-4",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.2,
+      "fx": 0.7,
+      "fy": 0.65
+    },
+    "gallery/bedroom/03.jpg": {
+      "src": "mannat-space-home-8",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.7,
+      "fx": 0.85,
+      "fy": 0.35
+    },
+    "gallery/modern-living/01.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "gallery/modern-living/02.jpg": {
+      "src": "luxury-living-room",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "gallery/modern-living/03.jpg": {
+      "src": "mannat-space-home-6",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "gallery/contemporary/01.jpg": {
+      "src": "mannat-space-home-6",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "gallery/contemporary/02.jpg": {
+      "src": "mannat-space-home-7",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.45
+    },
+    "gallery/contemporary/03.jpg": {
+      "src": "mannat-space-home-1",
+      "aspect": [
+        4,
+        3
+      ],
+      "zoom": 1.4,
+      "fx": 0.6,
+      "fy": 0.45
+    },
+    "blog/modern-interior-design-ideas.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "blog/luxury-living-room-designs.jpg": {
+      "src": "luxury-living-room",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "blog/modular-kitchen-planning.jpg": {
+      "src": "modular-kitchen",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "blog/bedroom-design-inspiration.jpg": {
+      "src": "mannat-space-home-4",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "blog/home-renovation-tips.jpg": {
+      "src": "mannat-space-home-6",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "blog/interior-design-trends.jpg": {
+      "src": "mannat-space-home-7",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "about/studio.jpg": {
+      "src": "mannat-space-home-1",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "about/philosophy.jpg": {
+      "src": "mannat-space-home-2",
+      "aspect": [
+        3,
+        2
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "about/coverage.jpg": {
+      "src": "mannat-space-home-5",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "home/cta.jpg": {
+      "src": "luxury-living-room",
+      "aspect": [
+        16,
+        9
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "home/intro-main.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "home/intro-detail.jpg": {
+      "src": "mannat-space-home-3",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1.2,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "home/process.jpg": {
+      "src": "modular-kitchen",
+      "aspect": [
+        21,
+        9
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "home/stats.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        16,
+        9
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "home/testimonials.jpg": {
+      "src": "luxury-living-room",
+      "aspect": [
+        16,
+        9
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "home/faq.jpg": {
+      "src": "mannat-space-home-4",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.6,
+      "fy": 0.5
+    },
+    "contact/studio.jpg": {
+      "src": "mannat-space-home-6",
+      "aspect": [
+        4,
+        5
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "heroes/services.jpg": {
+      "src": "modular-kitchen",
+      "aspect": [
+        16,
+        9
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.45
+    },
+    "heroes/projects.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        16,
+        9
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    },
+    "heroes/about.jpg": {
+      "src": "luxury-living-room",
+      "aspect": [
+        16,
+        9
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.55
+    },
+    "heroes/blogs.jpg": {
+      "src": "mannat-space-home-1",
+      "aspect": [
+        16,
+        9
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "heroes/contact.jpg": {
+      "src": "luxury-living-room",
+      "aspect": [
+        16,
+        9
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.4
+    },
+    "heroes/not-found.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        16,
+        9
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.5
+    },
+    "og/og-default.jpg": {
+      "src": "contemporary-residence",
+      "aspect": [
+        1200,
+        630
+      ],
+      "zoom": 1,
+      "fx": 0.5,
+      "fy": 0.6
+    }
+  }
+}
